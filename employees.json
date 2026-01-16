@@ -1,0 +1,18 @@
+[
+  {
+    "id": 4,
+    "name": "Phan Nhan Dat",
+    "age": 33,
+    "position": "Leader SAP",
+    "departmentId": 1,
+    "salary": 29999999
+  },
+  {
+    "id": 5,
+    "name": "Sang",
+    "age": 22,
+    "position": "leader",
+    "departmentId": 1,
+    "salary": 20000000
+  }
+]
